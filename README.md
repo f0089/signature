@@ -35,8 +35,8 @@ Kostenlose Supabase-Projekte werden nach längerer Zeit ohne Nutzung pausiert. F
 
 ## Verbindung zu Master
 
-Master (https://master.f00899050.workers.dev) öffnet dieses Programm aus einem Datensatz heraus mit dem Namen des Datensatzes. Dort erscheint der Knopf **An Master senden**, der die Unterschrift als PNG zurück in das Feld „Unterschrift“ des Datensatzes legt.
+Master (https://master.f00899050.workers.dev) zeigt dieses Programm als kleines Fenster direkt im Datensatz. Es ist auf das Nötigste reduziert: Name, Vorschau, „Nochmal“, „Alles würfeln“, sechs Stilvorschläge und **Übernehmen**. Der Knopf legt die Unterschrift als Bild in das Feld „Unterschrift“ des Datensatzes.
 
-- Der Knopf erscheint nur, wenn Signature aus Master geöffnet wurde (Adresse endet auf `#master`).
-- Nachrichten werden nur ausgetauscht, wenn sie von der Master-Adresse kommen (`MASTER_ORIGINS` im Programm) und vom Fenster, das Signature geöffnet hat.
-
+- Adressen: `#master&embed` (kleines Fenster in Master) und `#master` (eigenes Fenster, falls das kleine Fenster nicht lädt).
+- Der Knopf erscheint nur, wenn Signature aus Master geöffnet wurde.
+- Nachrichten werden nur ausgetauscht, wenn sie von der Master-Adresse kommen (`MASTER_ORIGINS` im Programm) und vom Fenster, das Signature eingebettet oder geöffnet hat.
