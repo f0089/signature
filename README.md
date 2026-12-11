@@ -40,3 +40,5 @@ Master (https://master.f00899050.workers.dev) zeigt dieses Programm als kleines 
 - Adressen: `#master&embed` (kleines Fenster in Master) und `#master` (eigenes Fenster, falls das kleine Fenster nicht lädt).
 - Der Knopf erscheint nur, wenn Signature aus Master geöffnet wurde.
 - Nachrichten werden nur ausgetauscht, wenn sie von der Master-Adresse kommen (`MASTER_ORIGINS` im Programm) und vom Fenster, das Signature eingebettet oder geöffnet hat.
+
+Im kleinen Fenster in Master gibt es einen „Zurück“-Knopf (Strg+Z) für die vorherige Unterschrift und einen Knopf zum Wiedervorgehen.
