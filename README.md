@@ -35,7 +35,7 @@ Kostenlose Supabase-Projekte werden nach längerer Zeit ohne Nutzung pausiert. F
 
 ## Verbindung zu Master
 
-Master (https://master.f00899050.workers.dev) zeigt dieses Programm als kleines Fenster direkt im Datensatz. Es ist auf das Nötigste reduziert: Name, Vorschau, „Nochmal“, „Alles würfeln“, sechs Stilvorschläge und **Übernehmen**. Der Knopf legt die Unterschrift als Bild in das Feld „Unterschrift“ des Datensatzes.
+Master (https://master.f00899050.workers.dev) zeigt dieses Programm als kleines Fenster direkt im Datensatz. Es ist auf das Nötigste reduziert: Name, Vorschau, „Nochmal“, „Alles würfeln“, sechs Stilvorschläge und **Übernehmen**. Der Knopf legt die Unterschrift als PNG mit transparentem Hintergrund in das Feld „Unterschrift“ des Datensatzes.
 
 - Adressen: `#master&embed` (kleines Fenster in Master) und `#master` (eigenes Fenster, falls das kleine Fenster nicht lädt).
 - Der Knopf erscheint nur, wenn Signature aus Master geöffnet wurde.
