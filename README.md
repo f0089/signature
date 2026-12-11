@@ -32,3 +32,11 @@ Die Tabelle `app_secret` bitte nicht ändern, sonst lässt sich das Programm nic
 | Supabase-Funktion `signature-unlock` | prüft den Code und gibt bei Erfolg den Schlüssel heraus |
 
 Kostenlose Supabase-Projekte werden nach längerer Zeit ohne Nutzung pausiert. Falls die Seite meldet, dass der Server nicht antwortet, das Projekt im Supabase-Dashboard wieder starten.
+
+## Verbindung zu Master
+
+Master (https://master.f00899050.workers.dev) öffnet dieses Programm aus einem Datensatz heraus mit dem Namen des Datensatzes. Dort erscheint der Knopf **An Master senden**, der die Unterschrift als PNG zurück in das Feld „Unterschrift“ des Datensatzes legt.
+
+- Der Knopf erscheint nur, wenn Signature aus Master geöffnet wurde (Adresse endet auf `#master`).
+- Nachrichten werden nur ausgetauscht, wenn sie von der Master-Adresse kommen (`MASTER_ORIGINS` im Programm) und vom Fenster, das Signature geöffnet hat.
+
